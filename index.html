@@ -16,7 +16,7 @@
     <div>
       <h1>Politique de confidentialité – MyDocare (éditée par DYNESIS TECH)</h1>
       <p>Comment l'application MyDocare, éditée par DYNESIS TECH, collecte, utilise et protège vos données personnelles, y compris vos données de santé.</p>
-      <span class="badge">Dernière mise à jour : 1er décembre 2026</span>
+      <span class="badge">Dernière mise à jour : 6 décembre 2026</span>
     </div>
   </div>
 </header>
@@ -39,14 +39,14 @@
       <li><a href="#modifications">Modifications</a></li>
       <li><a href="#contact">Contact</a></li>
     </ol>
-    <p class="updated">Dernière mise à jour : 1er décembre 2026</p>
+    <p class="updated">Dernière mise à jour : 6 décembre 2026</p>
   </aside>
 
   <main>
 
     <section class="section" id="introduction">
       <h2><span class="num">1</span>Introduction</h2>
-      <p>La présente politique de confidentialité s'applique à l'application mobile <strong>MyDocare</strong> (application Android publiée sur Google Play sous l'identifiant <code>com.curakare.app</code>, ainsi que sa version web), éditée par <strong>DYNESIS TECH</strong>.</p>
+      <p>La présente politique de confidentialité s'applique à l'application mobile <strong>MyDocare</strong> (application Android publiée sur Google Play et application iOS publiée sur l'App Store, sous l'identifiant <code>com.mydocare.app</code>, ainsi que sa version web), éditée par <strong>DYNESIS TECH</strong>.</p>
       <p>MyDocare est un service de livraison sécurisée de médicaments : le patient transmet son ordonnance à une pharmacie partenaire, le pharmacien l'examine et prépare la commande dans un caisson scellé, puis un livreur la remet au patient. L'application s'adresse à trois types d'utilisateurs : les <strong>patients</strong>, les <strong>pharmaciens</strong> des pharmacies partenaires et les <strong>livreurs</strong>.</p>
       <p>Elle explique quelles données personnelles sont collectées, pourquoi, avec qui elles sont partagées, combien de temps elles sont conservées et comment exercer vos droits, conformément au Règlement général sur la protection des données (RGPD – Règlement UE 2016/679) et à la loi « Informatique et Libertés ».</p>
     </section>
@@ -139,7 +139,7 @@
             </tr>
             <tr>
               <td>Identifiant publicitaire</td>
-              <td>Non collecté. L'application n'utilise pas l'identifiant publicitaire Android (Advertising ID).</td>
+              <td>Non collecté. L'application n'utilise ni l'identifiant publicitaire Android (Advertising ID), ni l'identifiant publicitaire Apple (IDFA), et ne vous suit pas à travers d'autres applications ou sites : elle ne vous demande donc pas l'autorisation de suivi (App Tracking Transparency).</td>
               <td>—</td>
               <td>—</td>
             </tr>
@@ -153,28 +153,29 @@
     </section>
 
     <section class="section" id="permissions">
-      <h2><span class="num">4</span>Permissions Android</h2>
+      <h2><span class="num">4</span>Permissions Android et iOS</h2>
       <p>L'application demande les permissions suivantes, uniquement au moment où la fonctionnalité concernée est utilisée :</p>
       <div class="table-wrap">
         <table>
           <thead><tr><th>Permission</th><th>Usage</th></tr></thead>
           <tbody>
             <tr>
-              <td>Localisation précise et approximative<br><code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code></td>
+              <td>Localisation<br>Android : <code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code><br>iOS : « Lorsque l'app est active »</td>
               <td>Pré-remplir votre adresse de livraison (patients) et partager la position du livreur pendant une livraison en cours. Au premier plan uniquement : l'application ne demande pas la localisation en arrière-plan.</td>
             </tr>
             <tr>
-              <td>Appareil photo<br><code>CAMERA</code></td>
+              <td>Appareil photo<br>Android : <code>CAMERA</code> · iOS : Appareil photo</td>
               <td>Scanner les QR codes de passation du caisson (retrait à la pharmacie, remise au patient, retour à la pharmacie), les caissons et les codes-barres des médicaments. Aucune photo n'est enregistrée par ce scanner.</td>
             </tr>
             <tr>
-              <td>Fichiers / documents<br>Sélecteur de documents du système Android</td>
+              <td>Fichiers / documents<br>Sélecteur de documents du système (Android et iOS)</td>
               <td>Joindre une ordonnance ou une carte (image ou PDF). L'application utilise le sélecteur du système : elle n'accède qu'au fichier que vous choisissez et n'a pas accès à l'ensemble de vos fichiers (aucune permission de lecture du stockage).</td>
             </tr>
           </tbody>
         </table>
       </div>
-      <p>Ces permissions sont facultatives : vous pouvez les refuser ou les retirer à tout moment dans les paramètres de votre appareil (Paramètres &gt; Applications &gt; MyDocare &gt; Autorisations). Certaines fonctions (scan, suivi en direct) ne seront alors plus disponibles.</p>
+      <p>L'application ne demande ni le micro, ni les contacts, ni la galerie photo, ni la localisation en arrière-plan, sur aucune plateforme.</p>
+      <p>Ces permissions sont facultatives : vous pouvez les refuser ou les retirer à tout moment dans les réglages de votre appareil (Android : Paramètres &gt; Applications &gt; MyDocare &gt; Autorisations ; iOS : Réglages &gt; MyDocare). Certaines fonctions (scan, suivi en direct) ne seront alors plus disponibles.</p>
     </section>
 
     <section class="section" id="bases-legales">
@@ -202,9 +203,12 @@
             <tr><td>MongoDB Atlas</td><td>Hébergement de la base de données (sous-traitant)</td><td>Données de compte, commandes, documents joints (ordonnances, cartes), données de santé.</td></tr>
             <tr><td>Prestataire d'envoi d'e-mails (SMTP)</td><td>Envoi des e-mails transactionnels (sous-traitant)</td><td>Adresse e-mail, prénom et contenu de l'e-mail (codes de connexion, réinitialisation, confirmation de suppression). Aucune donnée de santé.</td></tr>
             <tr><td>Stripe et PayPal</td><td>Traitement des paiements et remboursements</td><td>Montant et référence de la commande ; les données de paiement sont saisies directement chez eux.</td></tr>
-            <tr><td>OpenStreetMap (cartes et géocodage)</td><td>Affichage des fonds de carte, conversion d'adresses en coordonnées</td><td>Adresse IP, zone de carte affichée, adresse à géolocaliser. Aucune donnée de compte ni de santé.</td></tr>
-            <tr><td>Google Maps</td><td>Itinéraire, uniquement si vous appuyez sur « Itinéraire »</td><td>Adresse de destination, transmise à l'application Google Maps selon sa propre politique de confidentialité.</td></tr>
+            <tr><td>Google (Google Maps Platform – Maps SDK for Android)</td><td>Affichage des cartes dans l'application Android (suivi de la livraison, position de la pharmacie et du domicile)</td><td>Collectées automatiquement par le SDK Google Maps, selon la politique de confidentialité de Google : adresse IP, informations techniques de l'appareil (modèle, version du système), identifiant pseudonyme propre au SDK, rapports de plantage du SDK et interactions avec la carte (zoom, déplacement). Les repères (pharmacie, domicile, livreur) sont dessinés sur l'appareil. Aucune donnée de compte ni de santé.</td></tr>
+            <tr><td>IGN – Géoplateforme (Base Adresse Nationale)</td><td>Conversion d'adresses en coordonnées pour placer les repères sur la carte (géocodage), effectuée depuis notre serveur</td><td>Texte de l'adresse ou position à convertir, sans nom ni donnée de compte ou de santé. L'IGN ne reçoit pas votre adresse IP : la requête est faite par notre serveur. Données adresses : Base Adresse Nationale (Licence Ouverte).</td></tr>
+            <tr><td>OpenStreetMap (version web uniquement)</td><td>Fonds de carte de la version web</td><td>Adresse IP et zone de carte affichée. Aucune donnée de compte ni de santé.</td></tr>
+            <tr><td>Google Maps (application)</td><td>Itinéraire, uniquement si vous appuyez sur « Itinéraire » ou « Agrandir »</td><td>Adresse ou position de destination, transmise à l'application Google Maps selon sa propre politique de confidentialité.</td></tr>
             <tr><td>Expo (EAS Update)</td><td>Distribution des mises à jour de l'application</td><td>Adresse IP et informations techniques de l'appareil lors du téléchargement d'une mise à jour.</td></tr>
+            <tr><td>Apple (App Store et Plans)</td><td>Distribution de l'application iOS ; affichage des cartes dans l'application iOS (Apple Plans)</td><td>Apple traite des données liées au téléchargement et aux rapports de plantage, ainsi que la zone de carte affichée et des informations techniques lors du chargement des cartes, selon sa propre politique de confidentialité. Aucune donnée de compte ni de santé.</td></tr>
             <tr><td>Google (Google Play)</td><td>Distribution de l'application</td><td>Google Play traite des données liées au téléchargement et aux rapports de plantage selon sa propre politique de confidentialité.</td></tr>
             <tr><td>Autorités</td><td>Obligation légale</td><td>Uniquement si la loi l'exige.</td></tr>
           </tbody>
@@ -259,7 +263,7 @@
       <h2><span class="num">10</span>Suppression du compte et des données</h2>
       <p>Vous pouvez demander la suppression de votre compte et des données associées à tout moment, par l'un des moyens suivants :</p>
       <ul>
-        <li><strong>Dans l'application</strong> : onglet <em>Profil</em> &gt; « Supprimer mon compte et mes données », puis saisir votre mot de passe et confirmer. Ce chemin est disponible pour les patients, les pharmaciens et les livreurs.</li>
+        <li><strong>Dans l'application</strong> : onglet <em>Compte</em>, en bas de l’écran &gt; « Supprimer mon compte et mes données », puis saisir votre mot de passe et confirmer. Ce chemin est disponible pour les patients, les pharmaciens et les livreurs.</li>
         <li><strong>Par e-mail</strong> : écrivez à <a href="mailto:contact@dynesistech.fr?subject=Suppression%20de%20mon%20compte%20MyDocare">contact@dynesistech.fr</a> avec pour objet « Suppression de mon compte MyDocare », depuis l'adresse e-mail associée à votre compte.</li>
         <li><strong>Sur le web, sans installer l'application</strong> : via la page <a href="suppression-compte.html">Suppression de compte MyDocare</a>.</li>
       </ul>
@@ -299,6 +303,8 @@
     <nav aria-label="Liens">
       <strong>Navigation</strong>
       <a href="index.html">Politique de confidentialité</a>
+      <a href="conditions-utilisation.html">Conditions d'utilisation</a>
+      <a href="support.html">Assistance</a>
       <a href="suppression-compte.html">Supprimer mon compte</a>
     </nav>
     <div>
